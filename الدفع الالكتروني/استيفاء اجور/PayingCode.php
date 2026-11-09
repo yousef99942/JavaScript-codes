@@ -2,17 +2,31 @@ $userBill = [];
 foreach($this->paymentItems as $payment_item){
 $total_price = $payment_item->cost;
 
-$subTotal = $this->serviceRequest->reason;
+$DaysNumber = $this->serviceRequest->noOfDays; //مدة الدورة
+$Apply_Type = $this->serviceRequest->FFGG; //نوع الاستمارة
 
-if(count($subTotal) === 1 && in_array('النشر في مجلة الفكر القيادي للمعهد العالي لاعداد وتاهيل القادة', $subTotal,
-true)){
-$total_price = 100000;
-}elseif(count($subTotal) === 1 && in_array('التقديم (للامتحان التنافسي أو الدورة التدريبية) للمعهد العالي لاعداد وتاهيل
-القادة', $subTotal, true)){
-$total_price = 100000;
+if($Apply_Type === "استمارة الترشيح للبرامج التدريبية"){
+	if($DaysNumber === "(5-7) ايام"){
+		$total_price = 30000;
+	}elseif($DaysNumber === "(7-30) ايام"){
+		$total_price = 40000;
+	}elseif($DaysNumber === "(30-60) ايام"){
+		$total_price = 50000;
+	}elseif($DaysNumber === "(60-90) ايام"){
+		$total_price = 60000;
+	}elseif(
+		$DaysNumber === "البرنامــــــج المتخصـص لمنـــح حـــق التخويل من الدرجة (أ) والدرجة (ب) للمصارف (30 - 60) يوم" ||
+		$DaysNumber === "البرنامج المتخصص في اعداد المخمنين (30 - 60) يوم" ||
+		$DaysNumber === "البرنامج المتخصص في تأهيل الإدارات الوسطى"
+	){
+		$total_price = 100000;
+	}else{
+		$total_price = 0;
+	}
 }else{
-$total_price = 200000;
+	$total_price = 0;
 }
+
 
 $ratios = [];
 foreach($this->ratios as $ratio){
@@ -20,6 +34,7 @@ array_push($ratios, [
 'payment_transaction_ratio_id' => $ratio->id,
 'value' => $ratio->ratio * 0.01 * $total_price
 ]);}
+
 array_push($userBill,[
 'user_id' => $this->userId,
 'service_id' => $this->serviceId,
@@ -31,5 +46,5 @@ array_push($userBill,[
 ]
 );
 }
+
 return $userBill;
-dd('First condition met');
