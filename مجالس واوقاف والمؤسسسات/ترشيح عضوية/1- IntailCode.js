@@ -32,14 +32,20 @@
   this.inputFormField["mother"] = this.user.profile.mother; //جلب اسم الام
   //document.getElementsByName("mother")[0].disabled = true; //قفل حقل اسم الام
 
-  this.inputFormField["gender"] = this.user.gender; //جلب الجنس
-  document.getElementsByName("gender")[0].disabled = true; //قفل حقل الجنس
+  //this.inputFormField["gender"] = this.user.gender; //جلب الجنس
+  //document.getElementsByName("gender")[0].disabled = true; //قفل حقل الجنس
 
   this.inputFormField.birth = this.user.birth_date; //جلب تاريخ الميلاد
   //document.getElementsByName("birth")[0].disabled = true; //قفل حقل تاريخ الميلاد
 
-  this.inputFormField.phoone = this.user.phone_num; //جلب رقم الهاتف
-  document.getElementsByName("phoone")[0].disabled = true; //قفل حقل رقم الهاتف
+  console.log("Phone number: ");
+  if(!this.user.phone_num){
+    console.log("Phone number is not available.");
+  }
+  if(this.user.phone_num){
+    this.inputFormField.phoone = this.user.phone_num; //جلب رقم الهاتف
+    document.getElementsByName("phoone")[0].disabled = true; //قفل حقل رقم الهاتف
+  }
 
   this.inputFormField.idcardnum = this.user.profile.national_id.nationalID; //جلب رقم الموحدة
   document.getElementsByName("idcardnum")[0].disabled = true; //قفل حقل رقم الموحدة
