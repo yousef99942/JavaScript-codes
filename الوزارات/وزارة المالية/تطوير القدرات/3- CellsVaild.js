@@ -1,5 +1,5 @@
 {
-    if (this.inputFormField.WorkshopsNames === "اخرى") {
+    if (this.inputFormField.WorkshopChoose === "اخرى") {
     if (
       this.inputFormField["pName"] == null ||
       this.inputFormField["pName"] == ""

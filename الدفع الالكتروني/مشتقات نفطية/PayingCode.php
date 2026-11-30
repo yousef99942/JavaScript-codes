@@ -11,6 +11,17 @@ $Detect_Type = $this->serviceRequest->testMatFuelInfoDetectType; //نوع الك
 $Project_Place = $this->serviceRequest->testMatFuelInfoDetectLoc; //تحديد منطقة الكشف
 $Project_Type = $this->serviceRequest->testMatFuelInfoDetectTypEEE; //هل ضمن المشاريع الاستراتيجية
 
+//لحساب عدد المشتقات النفطية التي تم اختيارها من قبل المواطن في الطلب
+$Materials_Count_Length = is_array($Materials_Count)
+    ? count($Materials_Count)
+    : 0;
+
+
+if($Factory_Name != "اخرى"){
+    
+}elseif($Factory_Name == "اخرى"){
+
+}
 
 $ratios = [];
 foreach($this->ratios as $ratio){
