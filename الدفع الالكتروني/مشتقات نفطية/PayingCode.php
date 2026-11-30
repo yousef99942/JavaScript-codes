@@ -11,6 +11,7 @@ $Detect_Type = $this->serviceRequest->testMatFuelInfoDetectType; //نوع الك
 $Project_Place = $this->serviceRequest->testMatFuelInfoDetectLoc; //تحديد منطقة الكشف
 $Project_Type = $this->serviceRequest->testMatFuelInfoDetectTypEEE; //هل ضمن المشاريع الاستراتيجية
 
+
 $ratios = [];
 foreach($this->ratios as $ratio){
 array_push($ratios, [
