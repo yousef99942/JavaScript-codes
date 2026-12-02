@@ -1,6 +1,4 @@
-//Write your code here
 {
-
     getsubkathaa(event)  {
         let Values = [
             {
@@ -75,327 +73,156 @@
             {
                 Selected_Value: "كركوك",
                 Showed_Value: [
-                    "دبس",  "مركز قضاء الدبس", "العباسي",  "مركز قضاء الحويجة", "الحويجة", "الملتقى(ملا عبد الله)", "التون كبري", "الرشاد", "الرياض", "الزاب",  "مركز قضاء داقوق", "داقوق",
-                    "مركز قضاء كركوك", "كركوك", "ليلان", "قرة هنجير(الربيع)", "سركران (القدس)", "شوان", "تازة خورماتو",
-                    "يايجي",
+                    "دبس",  "مركز قضاء الدبس", "العباسي",  "مركز قضاء الحويجة", "الحويجة", "الملتقى(ملا عبد الله)", "التون كبري", "الرشاد", "الرياض", "الزاب",  "مركز قضاء داقوق", "داقوق", "مركز قضاء كركوك",
+                    "كركوك", "ليلان", "قرة هنجير(الربيع)", "سركران (القدس)", "شوان", "تازة خورماتو", "يايجي",
                 ],
             },
             {
                 Selected_Value: "كربلاء المقدسة",
                 Showed_Value: [
-                "عين تمر",  "مركز قضاء عين تمر",  "مركز قضاء الهندية", "الهندية",  "مركز قضاء الحر", "الحر",  "مركز قضاء الحسينية", "الحسينية",  "مركز قضاء الجدول الغربي", "الجدول الغربي",
-                "ناحية الخيرات",  "مركز قضاء كربلاء", "كربلاء",
-            ],
+                    "عين تمر", "مركز قضاء عين تمر", "مركز قضاء الهندية", "الهندية", "مركز قضاء الحر", "الحر", "مركز قضاء الحسينية", "الحسينية", "مركز قضاء الجدول الغربي", "الجدول الغربي", "ناحية الخيرات",
+                    "مركز قضاء كربلاء", "كربلاء",
+                ],
             },
             {
                 Selected_Value: "المثنى",
                 Showed_Value: [
-                    "الدراجي", "البصية", "مركز قضاء الهلال",  "الهلال", "الكرامة",  "مركز قضاء الخضر", "الخضر", "مركز قضاء المجد",  "المجد",  "مركز قضاء الوركاء", "الوركاء",  "مركز قضاء النجمي",
-                    "النجمي", "مركز قضاء الرميثة",  "الرميثة",  "مركز قضاء السلمان", "السلمان",  "مركز قضاء السماوة", "السماوة",  "مركز قضاء السوير", "السوير",
+                    "الدراجي", "البصية", "مركز قضاء الهلال", "الهلال", "الكرامة", "مركز قضاء الخضر", "الخضر", "مركز قضاء المجد", "المجد", "مركز قضاء الوركاء", "الوركاء", "مركز قضاء النجمي", "النجمي",
+                    "مركز قضاء الرميثة", "الرميثة", "مركز قضاء السلمان", "السلمان", "مركز قضاء السماوة", "السماوة", "مركز قضاء السوير", "السوير",
                 ],
             },
             {
                 Selected_Value: "ميسان",
                 Showed_Value: [
-                    "العدل",  "مركز قضاء العمارة", "العمارة", "البتراء (البتيرة)",   "مركز قضاء علي الغربي", "علي الغربي", "علي الشرقي", "مركز قضاء الكحلاء",  "الكحلاء", "الخير",
-                    "مركز قضاء الميمونة", "الميمونة",  "مركز قضاء المجر الكبير", "المجر الكبير", "المشرح", "العزير", "سيد أحمد الرفاعي", "السلام", "بني هاشم",
-                    "كميت",  "مركز قضاء كميت",  "مركز قضاء قلعة صالح", "قلعة صالح",
+                    "العدل", "مركز قضاء العمارة", "العمارة", "البتراء (البتيرة)", "مركز قضاء علي الغربي", "علي الغربي", "علي الشرقي", "مركز قضاء الكحلاء", "الكحلاء", "الخير", "مركز قضاء الميمونة",
+                    "الميمونة", "مركز قضاء المجر الكبير", "المجر الكبير", "المشرح", "العزير", "سيد أحمد الرفاعي", "السلام", "بني هاشم", "كميت", "مركز قضاء كميت", "مركز قضاء قلعة صالح", "قلعة صالح",
                 ],
             },
             {
                 Selected_Value: "النجف الاشرف",
                 Showed_Value: [
-                    "العباسية", "الحيدرية", "الحيرة", "الحرية",  "مركز قضاء الكوفة", "الكوفة", "مركز قضاء المناذرة",  "المناذرة",  "مركز قضاء المشخاب", "المشخاب", "القادسية",
-                    "النور (بانيقيا)",  "الرضوية", "مركز قضاء النجف", "النجف", "الشبكة",
+                    "العباسية", "الحيدرية", "الحيرة", "الحرية", "مركز قضاء الكوفة", "الكوفة", "مركز قضاء المناذرة", "المناذرة", "مركز قضاء المشخاب", "المشخاب", "القادسية", "النور (بانيقيا)", "الرضوية",
+                    "مركز قضاء النجف", "النجف", "الشبكة",
                 ],
             },
             {
                 Selected_Value: "نينوى",
                 Showed_Value: [
-                    "العياضية", "مركز قضاء البعاج","البعاج", "مركز قضاء الحضر","الحضر", "الكوير", "مركز قضاء الموصل","الموصل", "المحلبية", "القحطانية", "القيروان", "القيارة", "القوش", "الشمال", "مركز قضاء الشيخان","شيخان", "الشورة",  "التل", "تل عبطة",
-                    "الحمدانية (بغديدا)", "مركز قضاء الحمدانية","برطلة", "بعشيقة", "فايدة", "حمام العليل",  "مركز قضاء مخمور","مخمور", "ديبكة","ملاقرة", "نمرود", "قراج", "ربيعة","مركز قضاء سنجار", "سنجار", "مركز قضاء تلعفر","تلعفر", "مركز قضاء تلكيف","تلكيف", "وانة",
-                    "زيلكان", "زمار", "الفاروق",
+                    "العياضية", "مركز قضاء البعاج", "البعاج", "مركز قضاء الحضر", "الحضر", "الكوير", "مركز قضاء الموصل", "الموصل", "المحلبية", "القحطانية", "القيروان", "القيارة", "القوش", "الشمال",
+                    "مركز قضاء الشيخان", "شيخان", "الشورة", "التل", "تل عبطة", "الحمدانية (بغديدا)", "مركز قضاء الحمدانية", "برطلة", "بعشيقة", "فايدة", "حمام العليل", "مركز قضاء مخمور", "مخمور", "ديبكة",
+                    "ملاقرة", "نمرود", "قراج", "ربيعة", "مركز قضاء سنجار", "سنجار", "مركز قضاء تلعفر", "تلعفر", "مركز قضاء تلكيف", "تلكيف", "وانة", "زيلكان", "زمار", "الفاروق",
                 ],
             },
             {
                 Selected_Value: "واسط",
                 Showed_Value: [
-                    "الخلفاء (دبوني)", "الذهب (زرباطية)", "مركز قضاء الاحرار","الاحرار","مركز قضاء العزيزية", "العزيزية", "سيد الشهداء","البشائر", "مركز قضاء الحي","الحي","مركز قضاء الكوت", "الكوت",
-                    "مركز قضاء الموفقية","الموفقية","مركز قضاء النعمانية", "النعمانية", "الشحمية", "مركز قضاء الصويرة","الصويرة", "مركز قضاء الزبيدية","الزبيدية", "مركز قضاء بدرة","بدرة",
-                    "جصان", "شيخ سعد", "الحفرية (تاج الدين)", "واسط القديمة","ناحية واسط",
+                    "الخلفاء (دبوني)", "الذهب (زرباطية)", "مركز قضاء الاحرار", "الاحرار", "مركز قضاء العزيزية", "العزيزية", "سيد الشهداء", "البشائر", "مركز قضاء الحي", "الحي", "مركز قضاء الكوت", "الكوت",
+                    "مركز قضاء الموفقية", "الموفقية", "مركز قضاء النعمانية", "النعمانية", "الشحمية", "مركز قضاء الصويرة", "الصويرة", "مركز قضاء الزبيدية", "الزبيدية", "مركز قضاء بدرة", "بدرة", "جصان",
+                    "شيخ سعد", "الحفرية (تاج الدين)", "واسط القديمة", "ناحية واسط",
                 ],
             },
         ];
         
-
-if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[0];
-}
-        else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[1];
-}
-      
-           else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[2];
-}
-           else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[3];
-}
-         else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[4];
-}
-          else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[5];
-}
-     
-       else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[6];
-}
-      else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[7];
-}
-      else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[8];
-}
-          else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[9];
-}
-        else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[10];
-}
-    else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[11];
-}   
-   
-      else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[12];
-}  
-          else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[13];
-}  
-         else
-          if (x == ) {
-    var element = document.getElementById("95897");
-    if (element) {
-        element.style.display = "block";
-    }
-    this.group_of_form[1].fields[1].properties[0].values = minisubcity[14];
-}  
-      },
+        let Result = Values.find((item) => item.Selected_Value === event);
+        if (Result) {
+            this.group_of_form[1].fields[1].properties[0].values = Result.Showed_Value;
+        }else{
+            this.group_of_form[1].fields[1].properties[0].values = [];
+        }
+    },
         
-         coordination_Hide(event){
-      
-               if (event=="نعم") {
-          
-               document.getElementById("95593").style.display = "block"; //حقل الملاحظة
-                document.getElementById("95771").style.display = "block"; //القضاء
-                 document.getElementById("95768").style.display = "block";//الناحية
-                document.getElementById("95775").style.display = "block"; //التخطيط العمراني
-                document.getElementById("95777").style.display = "block"; //البيئة
-                 document.getElementById("95778").style.display = "block";//الزراعة
-                 document.getElementById("95779").style.display = "block"; //الطرق والجسور
-                document.getElementById("95784").style.display = "block"; //الكهرباء
-                 document.getElementById("95786").style.display = "block";//الاتصالات 
-                 document.getElementById("95787").style.display = "block"; //النفط
-                 document.getElementById("95788").style.display = "block"; //الاثار
-                 document.getElementById("95790").style.display = "block";//عقارات الدولة
-                 document.getElementById("95791").style.display = "block"; //المسح الجيولوجي
-                 document.getElementById("95793").style.display = "block"; //الموارد المائية
-                 document.getElementById("95795").style.display = "block";//سكان القرية
-                  //document.getElementById("94405").style.display = "block";//اخرى تذكر
-               }else{
-                 document.getElementById("95593").style.display = "none"; //حقل الملاحظة
-               document.getElementById("95771").style.display = "none";//القضاء
-                 document.getElementById("95768").style.display = "none"; //الناحية
-                    document.getElementById("95775").style.display = "none"; //التخطيط العمراني
-                 document.getElementById("95777").style.display = "none";//البيئة
-                 document.getElementById("95778").style.display = "none"; //الزراعة
-                 document.getElementById("95779").style.display = "none"; //الطرق والجسور
-                document.getElementById("95784").style.display = "none";//الكهرباء
-                 document.getElementById("95786").style.display = "none"; //الاتصالات
-                 document.getElementById("95787").style.display = "none"; //النفط
-                 document.getElementById("95788").style.display = "none";//الاثار
-                 document.getElementById("95790").style.display = "none"; //عقارات الدولة
-                  document.getElementById("95791").style.display = "none"; //المسح الجيولوجي
-               document.getElementById("95793").style.display = "none";//الموارد المائية
-                 document.getElementById("95795").style.display = "none"; //سكان القرية
-              //    document.getElementById("94405").style.display = "none"; //اخرى تذكر
-               }
-           
+    coordination_Hide(event){
+        let Fields_ID = [
+            "95593", //حقل الملاحظة
+            "95771", //القضاء
+            "95768", //الناحية
+            "95775", //التخطيط العمراني
+            "95777", //البيئة
+            "95778", //الزراعة
+            "95779", //الطرق والجسور
+            "95784", //الكهرباء
+            "95786", //الاتصالات
+            "95787", //النفط
+            "95788", //الاثار
+            "95790", //عقارات الدولة
+            "95791", //المسح الجيولوجي
+            "95793", //الموارد المائية
+            "95795", //سكان القرية
+            //"94405", //اخرى تذكر
+        ]
+        if (event == "نعم") {
+            Fields_ID.forEach((id) => {
+                document.getElementById(id).style.display = "block";
+            });
+        }else{
+            Fields_ID.forEach((id) => {
+                document.getElementById(id).style.display = "none";
+            });
+        }
     },
       
-      suggeectlocalion_Hide(event){
-      
-               if (event=="ضمن القرى المرشحة للتطوير") {
-          
-               document.getElementById("96937").style.display = "block"; //مقومات التطوير
-                document.getElementById("97011").style.display = "block"; //مقومات اخرى
-                 document.getElementById("96938").style.display = "block";//اخرى تذكر
-                    }
-        else{
-                 document.getElementById("96937").style.display = "none"; //مقومات التطوير
-                document.getElementById("97011").style.display = "none"; //مقومات اخرى
-                 document.getElementById("96938").style.display = "none";//اخرى تذكر
-                      }
-           
+    suggeectlocalion_Hide(event){
+        if (event=="ضمن القرى المرشحة للتطوير") {
+            document.getElementById("96937").style.display = "block"; //مقومات التطوير
+            document.getElementById("97011").style.display = "block"; //مقومات اخرى
+            document.getElementById("96938").style.display = "block";//اخرى تذكر
+        }else{
+            document.getElementById("96937").style.display = "none"; //مقومات التطوير
+            document.getElementById("97011").style.display = "none"; //مقومات اخرى
+            document.getElementById("96938").style.display = "none";//اخرى تذكر
+        }    
     },
       
-       type_hide(event){
-      
-               if (event=="وزارة المالية") {
-          
-                   document.getElementById("97987").style.display = "none";
-             
-                    }
-        else{
-            document.getElementById("97987").style.display = "block";
-                
-                      }
-           
+    type_hide(event){
+        if (event=="وزارة المالية") {
+            document.getElementById("97987").style.display = "none";
+        }else{
+            document.getElementById("97987").style.display = "block";    
+        }  
     },
       
-      othertype_Hide(event){
-      
-               if (event==true) {
-          
-            
-                  document.getElementById("96927").style.display = "block";//اخرى تذكر
-               }else{
-                 
-               document.getElementById("96927").style.display = "none"; //اخرى تذكر
-               }
-           
+    othertype_Hide(event){
+        if (event) {
+            document.getElementById("96927").style.display = "block";//اخرى تذكر
+        }else{
+            document.getElementById("96927").style.display = "none"; //اخرى تذكر
+        }   
     },
       
-        othertabea_Hide(event){
-      
-               if (event==true) {
-          
-            
-                  document.getElementById("96990").style.display = "block";//اخرى تذكر
-               }else{
-                 
-               document.getElementById("96990").style.display = "none"; //اخرى تذكر
-               }
-           
+    othertabea_Hide(event){
+        if (event) {
+            document.getElementById("96990").style.display = "block";//اخرى تذكر
+        }else{         
+            document.getElementById("96990").style.display = "none"; //اخرى تذكر
+        }   
     },
       
-        otheractivity_Hide(event){
-      
-               if (event==true) {
-                    
-                  document.getElementById("96952").style.display = "block";//اخرى نشاط
-               }else{
-                 
-               document.getElementById("96952").style.display = "none"; //اخرى نشاط
-               }
-           
+    otheractivity_Hide(event){
+        if (event) {   
+            document.getElementById("96952").style.display = "block";//اخرى نشاط
+        }else{         
+            document.getElementById("96952").style.display = "none"; //اخرى نشاط
+        }   
     },
       
-     othersuggeectlocalion_Hide(event){
-      
-               if (event==true) {
-          
-            
-                  document.getElementById("96938").style.display = "block";//اخرى تذكر
-               }else{
-                 
-               document.getElementById("96938").style.display = "none"; //اخرى تذكر
-               }
-           
+    othersuggeectlocalion_Hide(event){
+        if (event) {
+            document.getElementById("96938").style.display = "block";//اخرى تذكر
+        }else{         
+            document.getElementById("96938").style.display = "none"; //اخرى تذكر
+        }   
     },
       
-       otherr_Hide(event){
-      
-               if (event==true) {
-          
-            
-                  document.getElementById("97025").style.display = "block";//محددات اخرى
-               }else{
-                 
-               document.getElementById("97025").style.display = "none"; //محددات اخرى
-               }
-           
+    otherr_Hide(event){
+        if (event) {
+            document.getElementById("97025").style.display = "block";//محددات اخرى
+        }else{         
+            document.getElementById("97025").style.display = "none"; //محددات اخرى
+        } 
     },
-      
-    
-      
-      
-      
-      Add_donam(event) {
-    const value = this.group_of_form[1].fields[6].properties[0].values;
-    this.inputFormField.areatot = value + " دونم";
-}
 
-       
-
+    Add_donam(event) {
+        const value = this.group_of_form[1].fields[6].properties[0].values;
+        this.inputFormField.areatot = value + " دونم";
+    }
 }

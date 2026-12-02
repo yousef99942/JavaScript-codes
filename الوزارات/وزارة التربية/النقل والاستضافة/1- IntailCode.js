@@ -55,4 +55,13 @@
     ];
 
     Arabic_Symbols_Numbers_Only(Fields_ID);
+    //-------------------------------------------------------------------------------------------------------------------------------------------
+    //حصر حقل تاريخ الميلاد
+    let Start_Date = `${new Date().getFullYear() - 25}-01-01`;
+  let End_Date = `${new Date().getFullYear() - 6}-12-31`;
+  document.getElementById("97410").addEventListener("keydown", function (event) {
+    event.preventDefault();
+  });
+  document.getElementsByName("BirthDate")[0].setAttribute("min", Start_Date);
+  document.getElementsByName("BirthDate")[0].setAttribute("max", End_Date);
 }

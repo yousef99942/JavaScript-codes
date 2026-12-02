@@ -519,7 +519,7 @@
   //* خاص بقيمة التاريخ التي سوف ينتهي بها الحقل وفي حالة مثالنا هو تاريخ ميلاد اصحاب الفئة العمريه ذات ال18 عاما End_Date
   //* ونضع الفئة العمرية المطلوبة End_Date وقيمة 18 في المتغير  Start_Date اذا اردنا تغيير الفئة العمرية فنقوم بتغيير القيمة 80 في المتغير
   //* في هذه الحالة الفئة العمرية التي تم تحديدها يتم تحديث السنوات الخاصه بها تلقائيا كل سنة لتتناسب مع الفئة العمرية المحددة من قبلنا
-  let Start_Date = `${new Date().getFullYear() - 80}-12-31`;
+  let Start_Date = `${new Date().getFullYear() - 80}-01-01`;
   let End_Date = `${new Date().getFullYear() - 18}-12-31`;
   ocument.getElementById("49392").addEventListener("keydown", function (event) {
     event.preventDefault();
