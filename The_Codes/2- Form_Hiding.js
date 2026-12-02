@@ -46,8 +46,8 @@
     First_Case(event){
         this.inputFormField["ProgName"] = null; //* لتفريغ الحقل من محتواه inputFormField نضع الاسم البرمجي للحقل المتغير المراد اخفائه داخل "" في ايعاز
 
-        //* هنا نضع القيمة او القيم الموجودة التي على اساسها يظهر الحقل المتغير وبخلافه يختفي
-        //* getElementById الخاص بالحقل داخل "" في ايعاز IDنضع الـ
+        //* هنا نضع القيمة او القيم التي عند اختيارها يظهر الحقل المتغير وبخلافه يختفي
+        //* getElementById الخاص بالحقل الذي سوف نقوم باخفائه واظهاره داخل "" في ايعاز IDنضع الـ
         if(event == "قيمة الشرط"){
             document.getElementById("64413").style.display = "block"; //* لاظهار الحقل عند تحقق الشرط
         }else{
@@ -60,13 +60,13 @@
     Second_Case(event){
         //* او اسم برمجي لمعرفة الحقل الخاص به ID وجود التعليقات امام كل
         //* يمكن اضافة او حذف حقول من المصفوفتين حسب عدد الحقول المطلوب اخفائهم
-        //* الخاصة بكل حقل ID قيم
+        //* الخاصة بكل حقل سيتم اخفائه واظهاره ID قيم
         var Fields_IDs = [
             "12345", //* الحقل الاول ID
             "56789", //* الحقل الثاني ID
             "14789", //* الحقل الثالث ID
         ],
-        //* الاسماء البرمجية الخاصة بكل حقل
+        //* الاسماء البرمجية الخاصة بكل حقل سيتم اخفائه واظهاره
         Field_Progs = [
             "FirstProg", //* الاسم البرمجي للحقل الاول
             "SecondProg", //* الاسم البرمجي للحقل الثاني
@@ -75,7 +75,7 @@
 
         Field_Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* تفريغ الحقول من النص الذي بداخلها
 
-        //* هنا نضع الشرط او الشروط الذي على اساسه الحقول تظهر وخلافه يختفي
+        //* هنا نضع القيمة او القيم التي عند اختيارها يظهر الحقل المتغير وبخلافه يختفي
         if(event == "قيمة الشرط"){
             Fields_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "block"); //* لاظهار الحقول عند تحقق الشرط
         }else{
@@ -90,7 +90,7 @@
 
         let Condition_Value = "قيمة الشرط"; //* في هذا المتغير نضع قيمة الشرط التي ستجعل الحقل المطلوب اخفائه يظهر وعند عدم اختيارها يختفي الحقل
 
-        //* getElementById الخاص بالحقل داخل "" في ايعاز IDنضع الـ
+        //* getElementById الخاص بالحقل الذي سوف نقوم باخفائه واظهاره داخل "" في ايعاز IDنضع الـ
         if(event.includes(Condition_Value)){
             document.getElementById("89571").style.display = "block"; //* لاظهار الحقل عند تحقق الشرط
         }else{
@@ -103,13 +103,13 @@
     Fourth_Case(event){
         //* او اسم برمجي لمعرفة الحقل الخاص به ID وجود التعليقات امام كل
         //* يمكن اضافة او حذف حقول من المصفوفتين حسب عدد الحقول المطلوب اخفائهم
-        //* الخاصة بكل حقل ID
+        //* الخاصة بكل حقل يتم اخفائه واظهاره ID
         var Fields_IDs = [
             "12345", //* الحقل المتغير الاول ID
             "56789", //* الحقل المتغير الثاني ID
             "14789", //* الحقل المتغير الثالث ID
         ],
-        //* الاسماء البرمجية الخاصة بكل حقل
+        //* الاسماء البرمجية الخاصة بكل حقل يتم اخفائه واظهاره
         Field_Progs = [
             "FirstProg", //* الاسم البرمجي للحقل المتغير الاول
             "SecondProg", //* الاسم البرمجي للحقل المتغير الثاني
@@ -121,7 +121,7 @@
         //! في هذا المتغير نضع قيمة الشرط التي ستجعل الحقل يظهر وعند عدم اختيارها يختفي الحقل condition_Value
         let Condition_Value = "قيمة الشرط";
 
-        //* getElementById الخاص بالحقل داخل "" في ايعاز IDنضع الـ
+        //* getElementById الخاص بالحقل الذي سوف نقوم باخفائه واظهاره داخل "" في ايعاز IDنضع الـ
         if(event.includes(Condition_Value)){
             Fields_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "block"); //* لاظهار الحقل عند تحقق الشرط
         }else{
@@ -141,17 +141,14 @@
             "ThirdProg", //* الاسم البرمجي للحقل الثالث
         ];
 
-        //* لافراغ محتوى حقول المجموعة
-        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null);
+        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* لافراغ محتوى حقول المجموعة
 
         //* لجعل الكود يميز انها مجموعة وليس حقل _group مع اضافة getElementById الخاص بالمجموعة داخل "" في ايعاز IDنضع الـ
         //* هنا نضع الشرط او الشروط التي على اساسه المجموعة تظهر وخلافه تختقي
         if(event == "الشرط الاول"){
-            //!لاظهار المجموعة عند تحقق الشرط
-            document.getElementById("12345_group").style.display = "block";
+            document.getElementById("12345_group").style.display = "block"; //!لاظهار المجموعة عند تحقق الشرط
         }else{
-            //! لاخفاء المجموعة عند تحقق الشرط
-            document.getElementById("12345_group").style.display = "none";
+            document.getElementById("12345_group").style.display = "none"; //! لاخفاء المجموعة عند تحقق الشرط
         }
     },
 
@@ -168,26 +165,23 @@
         //* الاسماء البرمجية الخاصة بكل حقول المجاميع
         //* يمكن اضافة او حذف حقول من المصفوفة حسب عدد الحقول الموجودة في كل مجموعة
         Progs = [
-            //* الاسماء البرمجية للمجموعة الاولى
+            //* الاسماء البرمجية الخاصة بحقول المجموعة الاولى
             "FirstName", //* الاسم البرمجي للحقل الاول
             "SecondName", //* الاسم البرمجي للحقل الثاني
             "ThirdName", //* الاسم البرمجي للحقل الثالث
-            //* الاسماء البرمجية للمجموعة الثانية
+            //* الاسماء البرمجية الخاصة بحقول المجموعة الثانية
             "FourthName", //* الاسم البرمجي للحقل الاول
             "FifthName", //* الاسم البرمجي للحقل الثاني
             "SixthName", //* الاسم البرمجي للحقل الثالث
         ];
 
-        //* لافراغ محتوى حقول المجاميع
-        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null);
+        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* لافراغ محتوى حقول المجاميع
 
         //* هنا نضع الشرط او الشروط التي على اساسها المجموعة تظهر وخلافه تختقي
         if(event == "الشرط الاول"){
-            //! لاظهار المجاميع عند تحقق الشرط
-            Group_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "block");
+            Group_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "block"); //! لاظهار المجاميع عند تحقق الشرط
         }else{
-            //! لاخفاء المجاميع عند تحقق الشرط
-            Group_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
+            Group_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "none"); //! لاخفاء المجاميع عند تحقق الشرط
         }
     },
 
@@ -203,19 +197,16 @@
             "ThirdName", //الاسم البرمجي للحقل الثالث
         ];
 
-        //* لافراغ محتوى حقول المجموعة
-        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null);
+        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* لافراغ محتوى حقول المجموعة
 
         //* في هذا المتغير نضع قيمة الشرط التي ستجعل الحقل يظهر وعند عدم اختيارها يختفي الحقل condition_Value
         let Condition_Value = "قيمة الشرط";
 
         //* لجعل الكود يميز انها مجموعة وليس حقل _group مع اضافة getElementById الخاص بالمجموعة داخل "" في ايعاز IDنضع الـ
         if(event.includes(Condition_Value)){
-            //! لاظهار المجموعة عند تحقق الشرط
-            document.getElementById("12345_group").style.display = "block";
+            document.getElementById("12345_group").style.display = "block"; //! لاظهار المجموعة عند تحقق الشرط
         }else{
-            //! لاخفاء المجموعة عند تحقق الشرط
-            document.getElementById("12345_group").style.display = "none";
+            document.getElementById("12345_group").style.display = "none"; //! لاخفاء المجموعة عند تحقق الشرط
         }
     },
 
@@ -230,28 +221,25 @@
         ],
         //* الاسماء البرمجية الخاصة بكل حقول المجاميع
         Progs = [
-            //* الاسماء البرمجية للمجموعة الاولى
+            //* الاسماء البرمجية الخاصة بحقول المجموعة الاولى
             "FirstName", //* الاسم البرمجي للحقل الاول
             "SecondName", //* الاسم البرمجي للحقل الثاني
             "ThirdName", //* الاسم البرمجي للحقل الثالث
-            //* الاسماء البرمجية للمجموعة الثانية
+            //* الاسماء البرمجية الخاصة بحقول المجموعة الثانية
             "FourthName", //* الاسم البرمجي للحقل الاول
             "FifthName", //* الاسم البرمجي للحقل الثاني
             "SixthName", //* الاسم البرمجي للحقل الثالث
         ];
 
-        //* لافراغ محتوى حقول المجموعة
-        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null);
+        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* لافراغ محتوى حقول المجموعة
 
         //* في هذا المتغير نضع قيمة الشرط التي ستجعل الحقل يظهر وعند عدم اختيارها يختفي الحقل condition_Value
         let Condition_Value = "قيمة الشرط";
 
         if(event.includes(Condition_Value)){
-            //! لاظهار المجاميع عند تحقق الشرط
-            Group_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "block");
+            Group_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "block"); //! لاظهار المجاميع عند تحقق الشرط
         }else{
-            //! لاخفاء المجاميع عند تحقق الشرط
-            Group_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
+            Group_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "none"); //! لاخفاء المجاميع عند تحقق الشرط
         }
     },
 
@@ -263,19 +251,15 @@
         this.inputFormField["SecondField"] = null; //* inputFormField نضع الاسم البرمجي للحقل الاول داخل "" في ايعاز
 
         //* getElementById الخاص بالحقل داخل "" في ايعاز IDنضع الـ
-        //* نضع الشرط او الشروط التي ستظهر الحقل او الحقول التابعه لها وتخفي الحقل او الحقول غير التابعه لها if مع كل شرط
+        //* نضع الشرط او الشروط التي عند اختيارها ستظهر الحقل او الحقول التابعه لها وتخفي الحقل او الحقول غير التابعه لها if مع كل شرط
         if(event == "القيمة الاولى"){
-            //! اظهار الحقل الاول التابع لهذا الشرط
-            document.getElementById("12345").style.display = "block";
+            document.getElementById("12345").style.display = "block"; //! اظهار الحقل التابع لهذا الشرط
 
-            //! اخفاء الحقل الثاني التابع للشرط الثاني
-            document.getElementById("67890").style.display = "none";
+            document.getElementById("67890").style.display = "none"; //! اخفاء الحقل التابع للشرط الثاني
         }else if(event == "القيمة الثانية"){
-            //! اظهار الحقل الاول التابع لهذا الشرط
-            document.getElementById("67890").style.display = "block";
+            document.getElementById("67890").style.display = "block"; //! اظهار الحقل التابع لهذا الشرط
 
-            //! اخفاء الحقل الاول التابع للشرط الاول
-            document.getElementById("12345").style.display = "none";
+            document.getElementById("12345").style.display = "none"; //! اخفاء الحقل التابع للشرط الاول
         }else{
             //! اخفاء كل الحقول في حال عد اختيار اي قيمة متطابقة مع اي شرط
             document.getElementById("12345").style.display = "none";
@@ -294,19 +278,15 @@
         Second_Condition = "القيمة الثانية"; //* خاص بالشرط او الشروط التي عند تحققها يظهر الحقل الثاني Second_Condition
 
         //* getElementById الخاص بالحقل داخل "" في ايعاز IDنضع الـ
-        //* نضع الشرط او الشروط التي ستظهر الحقل او الحقول التابعه لها وتخفي الحقل او الحقول غير التابعه لها if مع كل شرط
+        //* نضع الشرط او الشروط التي عند اختيارها ستظهر الحقل او الحقول التابعه لها وتخفي الحقل او الحقول غير التابعه لها if مع كل شرط
         if(event.includes(First_Conidtion)){
-            //! اظهار الحقل الاول التابع بهذا الشرط
-            document.getElementById("12345").style.display = "block";
-
-            //! اخفاء الحقل الثاني التابع للشرط الثاني
-            document.getElementById("67890").style.display = "none";
+            document.getElementById("12345").style.display = "block"; //! اظهار الحقل التابع بهذا الشرط
+            
+            document.getElementById("67890").style.display = "none"; //! اخفاء الحقل التابع للشرط الثاني
         }else if(event.includes(Second_Condition)){
-            //! اظهار الحقل الاول التابع بهذا الشرط
-            document.getElementById("67890").style.display = "block";
+            document.getElementById("67890").style.display = "block"; //! اظهار الحقل التابع بهذا الشرط
 
-            //! اخفاء الحقل الاول التابع للشرط الاول
-            document.getElementById("12345").style.display = "none";
+            document.getElementById("12345").style.display = "none"; //! اخفاء الحقل التابع للشرط الاول
         }else{
             //! اخفاء كل الحقول في حال عد اختيار اي قيمة متطابقة مع اي شرط
             document.getElementById("12345").style.display = "none";
@@ -360,23 +340,19 @@
             "SixthField", //الحقل الثالث
         ];
 
-        //* لافراغ محتوى حقول المجموعة
-        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null);
+        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* لافراغ محتوى حقول المجموعة
 
         //* الموجود في المصفوفة اعلاه Selected_Value للتاكد من وجود القيمة التي اختارها المواطن ضمن شروط حقل
         let Result = Values.find((Finding) => event === Finding.Selected_Value);
 
         if(Result){
-            //! لاظهار الحقول الخاصة بالشرط الذي تحقق
-            Result.Showed_Fields.forEach((Hiding) => document.getElementById(Hiding).style.display = "block");
+            Result.Showed_Fields.forEach((Hiding) => document.getElementById(Hiding).style.display = "block"); //! لاظهار الحقول الخاصة بالشرط الذي تحقق
 
-            //! لاخفاء الحقول غير التابعة للشرط الذي تحقق
-            Result.Hidden_Fields.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
+            Result.Hidden_Fields.forEach((Hiding) => document.getElementById(Hiding).style.display = "none"); //! لاخفاء الحقول غير التابعة للشرط الذي تحقق
         }else{
-            //! لاخفاء جميع الحقول عند عدم تحقق اي شرط
             Values.forEach((Moving) => {
                 Moving.Showed_Fields.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
-            })
+            }); //! لاخفاء جميع الحقول عند عدم تحقق اي شرط
         }
     },
 
@@ -426,23 +402,19 @@
             "SixthField", //* الاسم البرمجي للحقل الثالث
         ];
 
-        //* لافراغ محتوى حقول المجموعة
-        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null);
+        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* لافراغ محتوى حقول المجموعة
 
         //* الموجود في المصفوفة اعلاه Selected_Value للتاكد من وجود القيمة التي اختارها المواطن ضمن شروط حقل
         let Result = Values.find((Finding) => event.includes(Finding.Selected_Value));
 
         if(Result){
-            //! اظهار الحقول الخاصة بالشرط المتحقق مع القيمة التي اختارها المواطن
-            Result.Showed_Fields.forEach((Hiding) => document.getElementById(Hiding).style.display = "block");
+            Result.Showed_Fields.forEach((Hiding) => document.getElementById(Hiding).style.display = "block"); //! اظهار الحقول الخاصة بالقيمة التي اختارها المواطن
 
-            //! اخفاء الحقول التي لا علاقه لها مع قيمة الشرط الذي تحقق
-            Result.Hidden_Fields.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
+            Result.Hidden_Fields.forEach((Hiding) => document.getElementById(Hiding).style.display = "none"); //! اخفاء الحقول التي لا علاقه لها بالقيمة التي اختارها المواطن
         }else{
-            //! لاخفاء جميع الحقول في حال عدم تحقق اي شرط
             Values.forEach((Looping) => {
                 Looping.Showed_Fields.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
-            })
+            }); //! لاخفاء جميع الحقول في حال عدم تحقق اي شرط
         }
     },
 
