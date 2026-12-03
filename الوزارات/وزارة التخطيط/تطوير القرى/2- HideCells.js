@@ -1,7 +1,7 @@
-//Write your code here
 {
     //متطلبات استحداث القرية
     First_Hide(event){
+        this.inputFormField["others"] = null; //اخرى تذكر
         if (event) {
             document.getElementById("94326").style.display = "block"; //اظهار حقل تذكر
         }else{
@@ -9,8 +9,19 @@
         }
     },
       
+    //عائدية الارض
+    conttype_Hide(event){
+        this.inputFormField["otherconttype"] = null; //اخرى تذكر
+        if (event) {
+            document.getElementById("96353").style.display = "block"; //اظهار حقل تذكر
+        }else{
+            document.getElementById("96353").style.display = "none"; //اخفاء حقل تذكر
+        }
+    },
+
     //الميزة الموقعية للقرية و الترابطات الوظيفية
     Second_Hide(event){
+        this.inputFormField["othersc"] = null; //اخرى تذكر
         if (event) {
             document.getElementById("94328").style.display = "block"; //اظهار حقل تذكر للعمرانية
         }else{
@@ -18,15 +29,6 @@
         }
     },
       
-    //عائدية الارض
-    conttype_Hide(event){
-        if (event) {
-            document.getElementById("96353").style.display = "block"; //اظهار حقل تذكر
-        }else{
-            document.getElementById("96353").style.display = "none"; //اخفاء حقل تذكر
-        }
-    },
-        
     //التنسيق
     Third_Hide(event){
         let Fields_ID = [
@@ -47,6 +49,26 @@
             "94404", //سكان القرية
             "94405", //اخرى تذكر
         ];
+
+        let Fields_Prog = [
+            "kathaatb", //القضاء
+            "tablea", //الناحية
+            "tableb", //التخطيط العمراني
+            "tablec", //البيئة
+            "tabled", //الزراعة
+            "tablee", //الطرق والجسور
+            "tablef", //الكهرباء
+            "tableg", //الاتصالات
+            "tableh", //النفط
+            "tablei", //الاثار
+            "tablej", //عقارات الدولة
+            "tablek", //المسح الجيولوجي
+            "tablel", //الموارد المائية
+            "tablem", //سكان القرية
+            "tablen", //اخرى تذكر
+        ];
+
+        Fields_Prog.forEach((Clearing) => this.inputFormField[Clearing] = null); //مسح الحقول
         if (event=="نعم") {
             //  document.getElementById("94115").style.display = "block"; //القضاء
             Fields_ID.forEach((Hiding) => document.getElementById(Hiding).style.display = "block");
@@ -56,7 +78,12 @@
            
     },
       
+    //البيئة
     fourth_Hide(event){
+        this.inputFormField["suggest"] = null; //- ماهي الأثار البيئية المتوقعة لموقع القرية المقترح تذكر
+        this.inputFormField["treatmentsuggest"] = null; //- ماهي المعالجات البيئية المقترحة تذكر
+        this.inputFormField["studyeffect"] = null; //وجود دراسة للأثر البيئي للمشروع
+        this.inputFormField["recommendations"] = null; //- أبـــرز تـــوصيــاتـــه:
         if (event== "لايوجد") {
             document.getElementById("94257").style.display = "none"; //اخفاء حقل ماهي الأثار البيئية المتوقعة لموقع القرية المقترح تذكر
             document.getElementById("94258").style.display = "none"; //اخفاء حقل"- ماهي المعالجات البيئية المقترحة تذكر"

@@ -1,5 +1,7 @@
 {
+    //المعلومات الاساسية
     getsubkathaa(event)  {
+        this.inputFormField["district"] = null; //الوحدة الادارية :
         let Values = [
             {
                 Selected_Value: "الانبار",
@@ -131,6 +133,80 @@
         }
     },
         
+    //2 . تصنيف الارض و ملكيتها
+    othertabea_Hide(event){
+        this.inputFormField["otherchektabea"] = null; //اخرى تذكر
+        if (event) {
+            document.getElementById("96990").style.display = "block";//اخرى تذكر
+        }else{         
+            document.getElementById("96990").style.display = "none"; //اخرى تذكر
+        }   
+    },
+
+    //2 . تصنيف الارض و ملكيتها
+    othertype_Hide(event){
+        this.inputFormField["othercontype"] = null; //اخرى تذكر
+    if (event) {
+        document.getElementById("96927").style.display = "block";//اخرى تذكر
+    }else{
+        document.getElementById("96927").style.display = "none"; //اخرى تذكر
+    }   
+    },
+
+    //2 . تصنيف الارض و ملكيتها
+    type_hide(event){
+        this.inputFormField["typeone"] = null; //ملك صرف
+        if (event=="وزارة المالية") {
+            document.getElementById("97987").style.display = "none";
+        }else{
+            document.getElementById("97987").style.display = "block";    
+        }  
+    },
+
+    //4. الميزة الموقعية للمركز الحضري المقترح
+    otheractivity_Hide(event){
+        this.inputFormField["othersujlocation"] = null; //اخرى تذكر
+        if (event) {   
+            document.getElementById("96952").style.display = "block";//اخرى نشاط
+        }else{         
+            document.getElementById("96952").style.display = "none"; //اخرى نشاط
+        }   
+    },
+
+    //4. الميزة الموقعية للمركز الحضري المقترح
+    othersuggeectlocalion_Hide(event){
+        this.inputFormField["oother"] = null; //اخرى تذكر
+        if (event) {
+            document.getElementById("96938").style.display = "block";//اخرى تذكر
+        }else{         
+            document.getElementById("96938").style.display = "none"; //اخرى تذكر
+        }   
+    },
+
+    //4. الميزة الموقعية للمركز الحضري المقترح
+    suggeectlocalion_Hide(event){
+        this.inputFormField["suggeectlocalionchak"] = null; //مقومات التطوير
+        this.inputFormField["othersuggeectlocalion"] = null; //مقومات اخرى
+        if (event=="ضمن القرى المرشحة للتطوير") {
+            document.getElementById("96937").style.display = "block"; //مقومات التطوير
+            document.getElementById("97011").style.display = "block"; //مقومات اخرى
+        }else{
+            document.getElementById("96937").style.display = "none"; //مقومات التطوير
+            document.getElementById("97011").style.display = "none"; //مقومات اخرى
+        }    
+    },
+
+    //5- ماهي المحددات الموجودة في الموقع ؟
+    otherr_Hide(event){
+        this.inputFormField["otherdeterminants"] = null; //محددات اخرى
+        if (event) {
+            document.getElementById("97025").style.display = "block";//محددات اخرى
+        }else{         
+            document.getElementById("97025").style.display = "none"; //محددات اخرى
+        } 
+    },
+
+    //6- التنسيق
     coordination_Hide(event){
         let Fields_ID = [
             "95593", //حقل الملاحظة
@@ -149,7 +225,26 @@
             "95793", //الموارد المائية
             "95795", //سكان القرية
             //"94405", //اخرى تذكر
-        ]
+        ];
+
+        let Fields_Progs = [
+            "booknoo", //القضاء 
+            "booknno", //الناحية
+            "bno", //التخطيط العمراني
+            "boono", //البيئة
+            "boookno", //الزراعة
+            "bokno", //الطرق والجسور
+            "bookkno", //الكهرباء
+            "bbookkno", //الاتصالات
+            "boook", //النفط
+            "boknooo", //الاثار
+            "bboookk", //عقارات الدولة
+            "booookk", //المسح الجيولوجي
+            "bboookkk", //الموارد المائية
+            "bokono", //سكان القرية
+        ];
+
+        Fields_Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //مسح الحقول
         if (event == "نعم") {
             Fields_ID.forEach((id) => {
                 document.getElementById(id).style.display = "block";
@@ -161,66 +256,6 @@
         }
     },
       
-    suggeectlocalion_Hide(event){
-        if (event=="ضمن القرى المرشحة للتطوير") {
-            document.getElementById("96937").style.display = "block"; //مقومات التطوير
-            document.getElementById("97011").style.display = "block"; //مقومات اخرى
-            document.getElementById("96938").style.display = "block";//اخرى تذكر
-        }else{
-            document.getElementById("96937").style.display = "none"; //مقومات التطوير
-            document.getElementById("97011").style.display = "none"; //مقومات اخرى
-            document.getElementById("96938").style.display = "none";//اخرى تذكر
-        }    
-    },
-      
-    type_hide(event){
-        if (event=="وزارة المالية") {
-            document.getElementById("97987").style.display = "none";
-        }else{
-            document.getElementById("97987").style.display = "block";    
-        }  
-    },
-      
-    othertype_Hide(event){
-        if (event) {
-            document.getElementById("96927").style.display = "block";//اخرى تذكر
-        }else{
-            document.getElementById("96927").style.display = "none"; //اخرى تذكر
-        }   
-    },
-      
-    othertabea_Hide(event){
-        if (event) {
-            document.getElementById("96990").style.display = "block";//اخرى تذكر
-        }else{         
-            document.getElementById("96990").style.display = "none"; //اخرى تذكر
-        }   
-    },
-      
-    otheractivity_Hide(event){
-        if (event) {   
-            document.getElementById("96952").style.display = "block";//اخرى نشاط
-        }else{         
-            document.getElementById("96952").style.display = "none"; //اخرى نشاط
-        }   
-    },
-      
-    othersuggeectlocalion_Hide(event){
-        if (event) {
-            document.getElementById("96938").style.display = "block";//اخرى تذكر
-        }else{         
-            document.getElementById("96938").style.display = "none"; //اخرى تذكر
-        }   
-    },
-      
-    otherr_Hide(event){
-        if (event) {
-            document.getElementById("97025").style.display = "block";//محددات اخرى
-        }else{         
-            document.getElementById("97025").style.display = "none"; //محددات اخرى
-        } 
-    },
-
     Add_donam(event) {
         const value = this.group_of_form[1].fields[6].properties[0].values;
         this.inputFormField.areatot = value + " دونم";
