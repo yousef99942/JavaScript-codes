@@ -49,21 +49,4 @@
   ];
 
   Arabic_Only(Fields_ID);
-
-  //---------------------------------------------------------------------------------------------
-  //جلب المعلومات من بوابة اور
-  this.inputFormField.name = this.user.first_name;
-  document.getElementsByName("name")[0].disabled = true; //الاسم الاول
-
-  this.inputFormField.sname = this.user.middle_name;
-  document.getElementsByName("sname")[0].disabled = true; //الاسم الثاني
-
-  this.inputFormField.fname = this.user.last_name;
-  document.getElementsByName("fname")[0].disabled = true; //الاسم الثالث
-
-  this.inputFormField.gfname = this.user.forth_name;
-  document.getElementsByName("gfname")[0].disabled = true; //الاسم الرابع
-
-  this.inputFormField.mobilno = this.user.phone_num;
-  document.getElementsByName("mobilno")[0].disabled = true; //رقم الهاتف
 }

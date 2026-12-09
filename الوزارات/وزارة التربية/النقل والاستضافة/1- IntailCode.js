@@ -55,13 +55,38 @@
     ];
 
     Arabic_Symbols_Numbers_Only(Fields_ID);
+
+    //-------------------------------------------------------------------------------------------------------------------------------------------
+    //حصر الحقول باللغة العربية والانكليزية فقط
+    function Arabic_English_Only(Fields_ID){
+        for (var i = 0; i < Fields_ID.length; i++) {
+            const input = document.getElementById(Fields_ID[i]);
+
+            input.addEventListener("keydown", (e) => {
+                const ctrl = e.ctrlKey || e.metaKey;
+                if (ctrl || e.key.length > 1) return; // السماح بالاختصارات والأسهم
+
+                // الأحرف العربية والإنجليزية والمسافة
+                if (!/^[\u0600-\u06FFa-zA-Z\s]$/.test(e.key)) {
+                    e.preventDefault(); // منع أي شيء غير عربي أو إنجليزي
+                }
+            });
+        }
+    }
+
+    var Fields_ID = [
+        "97430", //اسم المدرسة الحالية
+    ];
+
+    Arabic_English_Only(Fields_ID);
+
     //-------------------------------------------------------------------------------------------------------------------------------------------
     //حصر حقل تاريخ الميلاد
     let Start_Date = `${new Date().getFullYear() - 25}-01-01`;
-  let End_Date = `${new Date().getFullYear() - 6}-12-31`;
-  document.getElementById("97410").addEventListener("keydown", function (event) {
-    event.preventDefault();
-  });
-  document.getElementsByName("BirthDate")[0].setAttribute("min", Start_Date);
-  document.getElementsByName("BirthDate")[0].setAttribute("max", End_Date);
+    let End_Date = `${new Date().getFullYear() - 6}-12-31`;
+    document.getElementById("97410").addEventListener("keydown", function (event) {
+        event.preventDefault();
+    });
+    document.getElementsByName("BirthDate")[0].setAttribute("min", Start_Date);
+    document.getElementsByName("BirthDate")[0].setAttribute("max", End_Date);
 }
