@@ -56,7 +56,7 @@
         this.inputFormField[Checking] == null ||
         this.inputFormField[Checking] == ""
       ) {
-        this.evalErr.push(`الحقل ${this.group_of_form[0].fields[Result.Fields_Loction[index]].label} مطلوب`);
+        this.evalErr.push(`الحقل ${this.group_of_form[1].fields[Result.Fields_Loction[index]].label} مطلوب`);
       }
     })
   }

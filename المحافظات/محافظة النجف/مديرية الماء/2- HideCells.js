@@ -1,5 +1,5 @@
 {
-    hidingc(event1){
+    hidingc(event){
         this.inputFormField["oname"] = null; //اسم صاحب الاشتراك الحالي
         this.inputFormField["nosub"] = null; //رقم الاشتراك
         if(event == "تغيير اسم المشترك" || event == "ايقاف تحقق اجور الماء" || event == "اعادة فتح مجرى الماء"){
