@@ -219,7 +219,7 @@
             "12345_group", //* المجموعة الاولى ID
             "56789_group", //* المجموعة الثانية ID
         ],
-        //* الاسماء البرمجية الخاصة بكل حقول المجاميع
+        //* الاسماء البرمجية الخاصة بحقول كل مجموعه من المجاميع
         Progs = [
             //* الاسماء البرمجية الخاصة بحقول المجموعة الاولى
             "FirstName", //* الاسم البرمجي للحقل الاول
@@ -422,7 +422,7 @@
     //! لاخفاء مجموعتين وكل مجموعة تظهر على اساس شرط معين
     //* Second_Case في الحالة رقم Form_Intail.js توجد تكملة للكود بالملف المسمى
     Thirteenth_Case(event){
-        //* الاسماء البرمجية لحقول كل مجموعة
+        //* الاسماء البرمجية الخاصة بحقول كل مجموعه من المجاميع
         var Progs = [
             //* حقول المجموعة الاولى
             "FirstField", //* الاسم البرمجي للحقل الاول
@@ -434,23 +434,18 @@
             "SixthField", //* الاسم البرمجي للحقل الثالث
         ];
 
-        //* لافراغ محتوى حقول المجموعة
-        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null);
+        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* لافراغ محتوى حقول المجموعة
         
-        //* نضع الشرط او الشروط التي ستظهر الحقل او الحقول التابعه لها وتخفي الحقل او الحقول غير التابعه لها if مع كل شرط
-        //* لجعل الكود يميز انها مجموعة وليس حقل _group مع اضافة getElementById الخاص بالمجموعة داخل "" في ايعاز IDنضع الـ
+        //* نضع الشرط او الشروط التي ستجعل الحقل او الحقول التابعه لها تظهر وتخفي الحقل او الحقول غير التابعه لها if مع كل شرط
+        //* لجعل المنصة تميز انها مجموعة وليس حقل _group مع اضافة getElementById الخاص بالمجموعة داخل "" في ايعاز IDنضع الـ
         if(event == "قيمة الشرط الاول"){
-            //! اظهار الحقل الاول التابع لهذا الشرط
-            document.getElementById("12345_group").style.display = "block";
+            document.getElementById("12345_group").style.display = "block"; //! اظهار الحقل الاول التابع لهذا الشرط
 
-            //! اخفاء الحقل الثاني التابع للشرط الثاني
-            document.getElementById("67890_group").style.display = "none";
+            document.getElementById("67890_group").style.display = "none"; //! اخفاء الحقل الثاني التابع للشرط الثاني
         }else if(event == "قيمة الشرط الثانية"){
-            //! اظهار الحقل الاول التابع لهذا الشرط
-            document.getElementById("67890_group").style.display = "block";
+            document.getElementById("67890_group").style.display = "block"; //! اظهار الحقل الاول التابع لهذا الشرط
 
-            //! اخفاء الحقل الاول التابع للشرط الاول
-            document.getElementById("12345_group").style.display = "none";
+            document.getElementById("12345_group").style.display = "none"; //! اخفاء الحقل الاول التابع للشرط الاول
         }else{
             //! اخفاء كل الحقول في حال عد اختيار اي قيمة متطابقة مع اي شرط
             document.getElementById("12345_group").style.display = "none";
@@ -492,26 +487,25 @@
             },
         ];
         
-        //* الاسماء البرمجية لحقول كل المجاميع
+        //* الاسماء البرمجية الخاصة بحقول كل مجموعه من المجاميع
         var Progs = [
-            //مجاميع اول شرط
-            //المجموعة الاولى
+            //* الاسماء البرمجية لحقول مجاميع الشرط الاول
+            //* الاسماء البرمجية لحقول المجموعة الاولى
             "FirstName", //الاسم البرمجي للحقل الاول
             "SecondName", //الاسم البرمجي للحقل الثاني
-            //المجموعة الثانية
+            //* الاسماء البرمجية لحقول المجموعة الثانية
             "ThirdName", //الاسم البرمجي للحقل الاول
             "FourthName", //الاسم البرمجي للحقل الثاني
-            //مجاميع ثاني شرط
-            //المجموعة الاولى
+            //* الاسماء البرمجية لحقول مجاميع الشرط الثاني
+            //* الاسماء البرمجية لحقول المجموعة الاولى
             "FifthName", //الاسم االبرمجي للحقل الاول
             "SixthName", //الاسم البرمجي للحقل الثاني
-            //المجموعة الثانية
+            //* الاسماء البرمجية لحقول المجموعة الثانية
             "SeventhName", //الاسم البرمجي للحقل الاول
             "EightName", //الاسم البرمجي للحقل الثاني
         ];
 
-        //* لافراغ محتوى حقول المجموعة
-        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null);
+        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* لافراغ محتوى حقول المجموعة
 
         //* الموجود في المصفوفة اعلاه Selected_Value للتاكد من وجود القيمة التي اختارها المواطن ضمن شروط حقل
         let Result = Values.find((Finding) => event === Finding.Selected_Value);
@@ -523,10 +517,9 @@
             //! اخفاء المجاميع التي لا علاقه لها مع قيمة الشرط الذي تحقق
             Result.Hidden_Groups.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
         }else{
-            //! لاخفاء جميع المجاميع في حال عدم تحقق اي شرط
             Values.forEach((Looping) => {
                 Looping.Showed_Groups.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
-            });
+            }); //! لاخفاء جميع المجاميع في حال عدم تحقق اي شرط
         }
     },
 
@@ -564,26 +557,25 @@
             },
         ];
 
-        //* الاسماء البرمجية لحقول كل المجاميع
+        //* الاسماء البرمجية الخاصة بحقول كل مجموعه من المجاميع
         var Progs = [
-            //مجاميع اول شرط
-            //المجموعة الاولى
+            //* الاسماء البرمجية لحقول مجاميع الشرط الاول
+            //* الاسماء البرمجية لحقول المجموعة الاولى
             "FirstName", //الاسم البرمجي للحقل الاول
             "SecondName", //الاسم البرمجي للحقل الثاني
-            //المجموعة الثانية
+            //* الاسماء البرمجية لحقول المجموعة الثانية
             "ThirdName", //الاسم البرمجي للحقل الاول
             "FourthName", //الاسم البرمجي للحقل الثاني
-            //مجاميع ثاني شرط
-            //المجموعة الاولى
+            //* الاسماء البرمجية لحقول مجاميع الشرط الثاني
+            //* الاسماء البرمجية لحقول المجموعة الاولى
             "FifthName", //الاسم االبرمجي للحقل الاول
             "SixthName", //الاسم البرمجي للحقل الثاني
-            //المجموعة الثانية
+            //* الاسماء البرمجية لحقول المجموعة الثانية
             "SeventhName", //الاسم البرمجي للحقل الاول
             "EightName", //الاسم البرمجي للحقل الثاني
         ];
 
-        //* لافراغ محتوى حقول المجموعة
-        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null);
+        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* لافراغ محتوى حقول المجموعة
 
         //* للتاكد من تطابق القيمة مع احد الشروط Selected_Valueلمقارنة القيمة التي يختارها المواطن مع قيم الـ
         let Result = Values.find((Finding) => event.includes(Finding.Selected_Value));
@@ -595,10 +587,9 @@
             //! اخفاء المجاميع التي لا علاقه لها مع قيمة الشرط الذي تحقق
             Result.Hidden_Groups.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
         }else{
-            //! لاخفاء جميع المجاميع في حال عدم تحقق اي شرط
             Values.forEach((Looping) => {
                 Looping.Showed_Groups.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
-            });
+            }); //! لاخفاء جميع المجاميع في حال عدم تحقق اي شرط
         }
     },
 
@@ -613,16 +604,14 @@
     */
     Sixteenth_Case(event){
         //* لتفريغ محتوى الحقل
-        this.inputFormField["FieldProg"] = null; //* inputFormField نضع الاسم البرمجي للحقل داخل "" في ايعاز
+        this.inputFormField["FieldProg"] = null; //* inputFormField نضع الاسم البرمجي للحقل الذي سيظهر ويختفي داخل "" في ايعاز
 
         //* ويمكن تطبيق نفس مبدا هذا الشرط على الحالات السابقة
-        //* getElementById الخاص بالحقل داخل "" في ايعاز IDنضع الـ
+        //* getElementById الخاص بالحقل الذي سيظهر ويختفي داخل "" في ايعاز IDنضع الـ
         if(event == "الشرط الاول" || event == "الشرط الثاني" || event == "الشرط الثالث"){
-            //! لاظهار الحقل عند تحقق احد الشروط
-            document.getElementById("12345").style.display = "block";
+            document.getElementById("12345").style.display = "block"; //! لاظهار الحقل عند تحقق احد الشروط
         }else{
-            //! لاخفاء الحقل عند عدم تحقق اي من الشروط
-            document.getElementById("12345").style.display = "none";
+            document.getElementById("12345").style.display = "none"; //! لاخفاء الحقل عند عدم تحقق اي من الشروط
         }
     },
 
@@ -635,18 +624,16 @@
         * يمكن رؤية الحالة التالية لايضاح عمل الايعاز
     */
     Seventeenth_Case(event){
-        var Selected_Value = ["الشرط الاول", "الشرط الثاني", "الشرط الثالث"]; //* قيم الشروط التي عند تحقق احداها يظهر الحقل
+        var Selected_Value = ["الشرط الاول", "الشرط الثاني", "الشرط الثالث"]; //* قيم التي عند اختيار احداها يظهر الحقل وعند عدم اختيار اي منها سيختفي الحقل
 
         //* لتفريغ محتوى الحقل
-        this.inputFormField["FieldProg"] = null; //* inputFormField نضع الاسم البرمجي للحقل داخل "" في ايعاز
+        this.inputFormField["FieldProg"] = null; //* inputFormField نضع الاسم البرمجي الحقل الذي سيظهر ويختفي داخل "" في ايعاز
 
-        //getElementById الخاص بالحقل داخل "" في ايعاز IDنضع الـ
+        //* getElementById الخاص بالحقل الذي سيظهر ويختفي داخل "" في ايعاز IDنضع الـ
         if(Selected_Value.includes(event)){
-            //! لاظهار الحقل عند تحقق احد الشروط
-            document.getElementById("12345").style.display = "block";
+            document.getElementById("12345").style.display = "block"; //! لاظهار الحقل عند تحقق احد الشروط
         }else{
-            //! لاخفاء الحقل عند عدم تحقق اي من الشروط
-            document.getElementById("12345").style.display = "none";
+            document.getElementById("12345").style.display = "none"; //! لاخفاء الحقل عند عدم تحقق اي من الشروط
         }
     },
 
@@ -664,28 +651,26 @@
     */
     Eighteenth_Case(event){
         //* لتفريغ محتوى الحقل
-        this.inputFormField["PorgName"] = null; //* inputFormField نضع الاسم البرمجي للحقل داخل "" في ايعاز
+        this.inputFormField["PorgName"] = null; //* inputFormField نضع الاسم البرمجي للحقل الذي سيظهر ويختفي داخل "" في ايعاز
 
-        //* getElementById الخاص بالحقل داخل "" في ايعاز IDنضع الـ
+        //* getElementById الخاص بالحقل الذي سيظهر ويختفي داخل "" في ايعاز IDنضع الـ
         if(event == "الشرط الاول" && this.inputFormField.ProgName == "الشرط الثاني"){
-            //! لاظهار الحقل عند تحقق الشرطين
-            document.getElementById("12345").style.display = "block";
+            document.getElementById("12345").style.display = "block"; //! لاظهار الحقل عند تحقق الشرطين
         }else{
-            //! لاخفاء الحقل عند عدم تحقق الشرطين او احد الشروط
-            document.getElementById("12345").style.display = "none";
+            document.getElementById("12345").style.display = "none"; //! لاخفاء الحقل عند عدم تحقق الشرطين او احد الشروط
         }
     },
 
     //-----------------------------------------------------------------------------------------------------------------------------
-    //وتغيير خصائصه Label اخفاء واظهار عدة حقول واحد الحقول
+    //! وتغيير خصائصه Label اخفاء واظهار عدة حقول واحد الحقول
     Nintheenth_Case(event){
-        //* حقول اول شرط ID ارقام
+        //* للحقول التي ستظهر وتختفي والخاصة باول شرط ID ارقام
         var First_IDs = [
             "12345", //* الحقل الاول ID
             "67890", //* الحقل الثاني ID
             "14789", //* الحقل الثالث ID
         ],
-        //* الاسماء البرمجية للحقول
+        //* الاسماء البرمجية للحقول التي ستظهر وتختفي
         Progs = [
             "FirstField", //* الاسم البرمجي للحقل الاول
             "SecondField", //* الاسم البرمجي للحقل الثاني
@@ -693,12 +678,10 @@
         ];
 
         //! لكونه حقل لا يُمكن الكتابه بداخله فلا يحتاج لتفريغ النص الذي بداخله Labelلا يحتاج اضافة الاسم البرمجي لحقل الـ
-        //* لافراغ محتوى حقول المجموعة
-        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null);
+        Progs.forEach((Clearing) => this.inputFormField[Clearing] = null); //* لافراغ محتوى حقول المجموعة
 
         if(event == "الشرط الاول"){
-            //! لاظهار الحقول عند تحقق الشرط
-            Fields_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "block");
+            Fields_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "block"); //! لاظهار الحقول عند تحقق الشرط
 
             //* Labelهذا الايعاز يقوم بتغيير خصائص حقل الـ
             /*
@@ -718,8 +701,7 @@
             document.getElementById("12345").style.cssText =
                 "color: #000000; font-size: 25px; font-weight: bold; background-color: #b2def6ff; padding-top: 10px; padding-bottom: 10px; text-align: center;";
         }else{
-            //! لاخفاء الحقول عند عدم تحقق الشرط
-            Fields_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "none");
+            Fields_IDs.forEach((Hiding) => document.getElementById(Hiding).style.display = "none"); //! لاخفاء الحقول عند عدم تحقق الشرط
         }
     },
 
@@ -730,8 +712,8 @@
     */
     Twentyth_Case(event){
         //! منهم يمثل حقل من الحقول التي سوف نتاكد منهم object وكل objects تحتوي على Values المصفوفة
-        //! قيمة الشرط Selected_Value
-        //! خاص بالقيم التي سوف تظهر بداخل القائمة المنسدلة عند تحقق الشرط Showed_Value
+        //! القيمة التي سوف يختارها المواطن Selected_Value
+        //! خاص بالقيم التي سوف تظهر بداخل القائمة المنسدلة عند تحقق الشرط واختيار القيمة المطلوبة Showed_Value
         //! يتم تكرار الجزء المحصور داخل اقواس {} مع اقواسه مع كل اضافة جديدة لحقل من نوع تاريخ داخل المصفوفة
         let Values = [
             { Selected_Value: "الشرط الاول", Showed_Value: ["القيمة الاولى", "القيمة الثانية", "القيمة الثالثة"] },
@@ -755,19 +737,17 @@
             * مثلا اذا كان تسلسل المجموعة هو 3 فنكتب الرقم 2 داخل الايعاز ونفس الشيء مع تسلسل الحقل
         */
 
-       //* للتاكد من وجود القيمة من ضمن الشروط في المصفوفة وارجاع قيمه عند وجوده
-       let Result = Values.find((Finding) => event == Finding.Selected_Value);
+       let Result = Values.find((Finding) => event == Finding.Selected_Value); //* للتاكد من وجود القيمة من ضمن الشروط في المصفوفة وارجاع قيمه عند وجوده
 
-       //* نستعمل السطر البرمجي الخاص باخفاء واظهار القائمة المنسدلة اذا في حال كان الحقل مخفي
-       //* لكن اذا كان الحقل ظاهر في كل الاحوال فيمكن حذف هذا السطر الخاص باخفاء واظهار القائمة المنسدلة
-       //* getElementById الخاص بالحقل داخل "" في ايعاز IDنضع الـ
+       //* نستعمل السطر البرمجي الخاص باخفاء واظهار القائمة المنسدلة اذا في حال كان حقل القائمة المنسدلة مخفي
+       //* لكن اذا كان حقل القائمة المنسدلة ظاهر في كل الاحوال فيمكن حذف هذا السطر الخاص باخفاء واظهار القائمة المنسدلة
+       //* getElementById الخاص بحقل القائمة المنسدلة داخل "" في ايعاز IDنضع الـ
        if(Result){
             document.getElementById("12345").style.display = "block";
             this.group_of_form[0].fields[9].properties[0].values = Result.Showed_Value;
        }else{
             document.getElementById("12345").style.display = "none";
-            //* عند عدم وجود القيمة المختارة من ضمن خيارات المصفوفة يتم تفريغ القائمة المنسدلة من اي قيم
-            this.group_of_form[0].fields[9].properties[0].values = [];
+            this.group_of_form[0].fields[9].properties[0].values = []; //* عند عدم وجود القيمة المختارة من ضمن خيارات المصفوفة يتم تفريغ القائمة المنسدلة من اي قيم
         }
     },
 
@@ -814,8 +794,8 @@
             {
                 Selected_Value: "ديالى",
                 Showed_Value: [
-                    "أبي صيدا", "العبارة", "الخالص", "المنصورية", "المقدادية", "الوجيهية", "السد العظيم", "السعدية", "السلام", "بلدروز", "بني سعد", "بعقوبة", "بهرز", "هبهب", "جبارة",
-                    "جلولاء", "كنعان", "خانقين", "مندلي", "قرة تبة", "سيف سعد",
+                    "أبي صيدا", "العبارة", "الخالص", "المنصورية", "المقدادية", "الوجيهية", "السد العظيم", "السعدية", "السلام", "بلدروز", "بني سعد", "بعقوبة", "بهرز", "هبهب",
+                    "جبارة", "جلولاء", "كنعان", "خانقين", "مندلي", "قرة تبة", "سيف سعد",
                 ]
             },
             {
@@ -841,7 +821,8 @@
             {
                 Selected_Value: "كركوك",
                 Showed_Value: [
-                    "دبس", "العباسي", "الحويجة", "الملتقى", "التون كبري", "الرشاد", "الرياض", "الزاب", "داقوق","كركوك", "ليلان", "قرة هنجير", "سركوان (القدس)", "شوان", "تازة", "يايجي",
+                    "دبس", "العباسي", "الحويجة", "الملتقى", "التون كبري", "الرشاد", "الرياض", "الزاب", "داقوق","كركوك", "ليلان", "قرة هنجير", "سركوان (القدس)", "شوان", "تازة",
+                    "يايجي",
                 ]
             },
             {
@@ -855,8 +836,8 @@
             {
                 Selected_Value: "ميسان",
                 Showed_Value: [
-                    "العدل", "العمارة", "علي الغربي", "علي الشرقي", "الكحلاء", "الخير", "الميمونة", "المجر الكبير", "المشرح", "العزيز", "سيد أحمد الرفاعي", "السلام", "بني هاشم", "كميت",
-                    "قلعة صالح",
+                    "العدل", "العمارة", "علي الغربي", "علي الشرقي", "الكحلاء", "الخير", "الميمونة", "المجر الكبير", "المشرح", "العزيز", "سيد أحمد الرفاعي", "السلام", "بني هاشم",
+                    "كميت", "قلعة صالح",
                 ]
             },
             {
@@ -892,9 +873,8 @@
             * في التسلسلين نحتاج ان نطرح ما قميته 1 من التسلسل الذي يتم اخذه
             * مثلا اذا كان تسلسل المجموعة هو 3 فنكتب الرقم 2 داخل الايعاز  ونفس الشيء مع تسلسل الحقل
         */
-
-        //* للتاكد من وجود القيمة من ضمن الشروط في المصفوفة وارجاع قيمه عند وجوده
-        let Result = Values.find((Finding) => event == Finding.Selected_Value);
+        
+        let Result = Values.find((Finding) => event == Finding.Selected_Value); //* للتاكد من وجود القيمة من ضمن الشروط في المصفوفة وارجاع قيمه عند وجوده
 
         //! نستعمل السطر البرمجي الخاص باخفاء القائمة المنسدلة اذا في حال كان الحقل مخفي
         //! لكن اذا كان الحقل ظاهر في كل الاحوال فيمكن حذف هذا السطر الخاص باخفاء واظهار القائمة المنسدلة
@@ -904,8 +884,7 @@
             this.group_of_form[0].fields[3].properties[0].values = Result.Showed_Value;
         }else{
             document.getElementById("35051").style.display = "none";
-            //! عند عدم وجود القيمة المختارة من ضمن خيارات المصفوفة يتم تفريغ القائمة المنسدلة من اي قيم
-            this.group_of_form[0].fields[3].properties[0].values = [];
+            this.group_of_form[0].fields[3].properties[0].values = []; //! عند عدم وجود القيمة المختارة من ضمن خيارات المصفوفة يتم تفريغ القائمة المنسدلة من اي قيم
         }
     },
 
@@ -980,12 +959,10 @@
                 document.getElementById("12345_group").style.display = "block";
 
                 loader.hide();
-                //* يمكن تغيير الجملة الخاصة بنجاح التسجيل من هنا
-                this.ssingleNotification("تم الدخول بنجاح", "top-right");
+                this.ssingleNotification("تم الدخول بنجاح", "top-right"); //* يمكن تغيير الجملة الخاصة بنجاح التسجيل من هنا
             }else{
                 loader.hide();
-                //* يمكن تغيير رسالة فشل تسجيل الدخول من هنا
-                this.singleNotification("رقم الهاتف غير مطابق مع المخول ", "top-right");
+                this.singleNotification("رقم الهاتف غير مطابق مع المخول ", "top-right"); //* يمكن تغيير رسالة فشل تسجيل الدخول من هنا
             }
         }
     },
@@ -1059,9 +1036,8 @@
             
             let First_Condition = this.inputFormField["FirstFieldsProg"]; //* inputFormField نضع الاسم البرمجي لحقل اليوزر داخل "" في ايعاز
             let Second_Condition = this.inputFormField["SecondFieldProg"]; //* inputFormField نضع الاسم البرمجي لحقل كملة المرور داخل "" في ايعاز
-
-            //* Values للتاكد من وجود اليوزر والباسوورد ضمن مصفوفة
-            let Result = Values.find((Finding) => First_Condition === Finding.UserName && Second_Condition === Finding.Password);
+            
+            let Result = Values.find((Finding) => First_Condition === Finding.UserName && Second_Condition === Finding.Password); //* Values للتاكد من وجود اليوزر والباسوورد ضمن مصفوفة
 
             if(Result){
                 //* عند نجاح تسجيل الدخول يتم اخفاء مجموعة تسجيل الدخول واظهار باقي المجاميع
@@ -1070,12 +1046,10 @@
                 document.getElementById("12345_group").style.display = "block";
 
                 loader.hide();
-                //! يمكن من هنا تغيير رسالة نجاح تسجيل الدخول
-                this.ssingleNotification("تم الدخول بنجاح", "top-right");
+                this.ssingleNotification("تم الدخول بنجاح", "top-right"); //! يمكن من هنا تغيير رسالة نجاح تسجيل الدخول
             }else{
-                loader.hide();
-                //! يمكن تغيير رسالة فشل تسجيل الدخول من هنا
-                this.singleNotification("رقم الهاتف غير مطابق مع المخول ", "top-right");
+                loader.hide();                
+                this.singleNotification("رقم الهاتف غير مطابق مع المخول ", "top-right"); //! يمكن تغيير رسالة فشل تسجيل الدخول من هنا
             }
         }
     },
