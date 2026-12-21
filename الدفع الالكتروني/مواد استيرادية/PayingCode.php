@@ -8,7 +8,7 @@ $Material_Type = $this->serviceRequest->estMatesttype; //نوع تقدير ال�
 //مضمون الطلب يتضمن قائمة بالمواد المطلوب استيرادها
 $Material_Number = $this->serviceRequest->estMatQuantity; //عدد المواد المطلوب استيرادها
 
-dd(gettype($Material_Number););
+dd(gettype($Material_Number));
 
 if($Material_Type === "مواد أولية"){
 

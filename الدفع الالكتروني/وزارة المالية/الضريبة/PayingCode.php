@@ -32,15 +32,7 @@ if($Directorate === "الجهاز التنفيذي لمحو الامية"){
     $pgwid = [321];
 }elseif($Directorate === "المديرية العامة للمناهج"){
     $pgwid = [322];
-}elseif($Directorate === ){
-    $pgwid = [];
-}elseif($Directorate === ){
-    $pgwid = [];
-}elseif($Directorate === ){
-    $pgwid = [];
-}elseif($Directorate === ){
-    $pgwid = [];
-}elseif($Directorate === ){
+}else{
     $pgwid = [];
 }
 
