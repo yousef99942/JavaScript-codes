@@ -8,15 +8,39 @@ $Material_Type = $this->serviceRequest->estMatesttype; //نوع تقدير ال�
 //مضمون الطلب يتضمن قائمة بالمواد المطلوب استيرادها
 $Material_Number = $this->serviceRequest->estMatQuantity; //عدد المواد المطلوب استيرادها
 
-dd(gettype($Material_Number));
+$StringToNumber = (int) $Material_Number;
+$OnesValue = 0;
+$TensValue = 0;
+$SubTotal = 0;
 
-if($Material_Type === "مواد أولية"){
+if($StringToNumber === 1){
+    $SubTotal = 500500;
+}elseif($StringToNumber === 2){
+    $SubTotal = 1001000;
+}elseif($StringToNumber >= 3 && $StringToNumber <= 10){
+    $SubTotal = 1501500;
+}elseif($StringToNumber > 10){
+    // استخراج خانة العشرات
+    $TensValue = intdiv($value, 10);
 
-}elseif($Material_Type === "خط إنتاجي"){
+    // استخراج خانة الآحاد
+    $OnesValue = $value % 10;
 
+    $SubTotal += (1501500 * $TensValue);
+    if($OnesValue === 1){
+        $SubTotal += 500500;
+    }elseif($OnesValue === 2){
+        $SubTotal += 1001000;
+    }elseif($OnesValue >= 3 && $OnesValue <= 10){
+        $SubTotal += 1501500;
+    }else{
+        $SubTotal += 0;
+    }
 }else{
-    $total_price = 0;
+    $SubTotal = 0;
 }
+
+$total_price = $SubTotal;
 
 foreach($this->ratios as $ratio){
 array_push($ratios, [

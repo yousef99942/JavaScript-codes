@@ -52,6 +52,7 @@
     //--------------------------------------------------------------------------------------------------------
     const now = new Date();
     const currentHour = now.getHours();
+    const currentDay = now.getDay();
 
     let Values = [
         "72599", // التقديم عن طريق
@@ -76,7 +77,10 @@
         "34947_group", //عنوان المشروع
     ];
 
-    if(currentHour >= 7 && currentHour <= 15){
+    let IsVaildTime = currentHour >= 7 && currentHour <= 15;
+    let IsVaildDay = currentDay >= 0 && currentDay <= 4;
+
+    if(IsVaildTime && IsVaildDay){
         Values.forEach((Hiding) => document.getElementById(Hiding).style.display = "block");
         document.getElementById("98335").style.display = "none"; //ليبل التنبيه
     }else{
@@ -85,4 +89,10 @@
         document.getElementById("98335").style.cssText =
             "color: #610000; font-size: 20px; font-weight: bold; padding-top: 15px; padding-bottom: 15px; text-align: center;";
     }
+
+
+
+
+     document.getElementById("34322").style.display = "none";
+   this.inputFormField["externalOfficeName"] = null;
 }

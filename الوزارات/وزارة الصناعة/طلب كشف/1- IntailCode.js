@@ -1,6 +1,7 @@
 {
     const now = new Date();
     const currentHour = now.getHours();
+    const currentDay = now.getDay();
 
     let Values = [
         "34929", //الوزارة
@@ -13,7 +14,10 @@
         "10894_group", //إحداثيات موقع المشروع الصناعي
     ];
 
-    if(currentHour >= 7 && currentHour <= 15){
+    let IsVaildTime = currentHour >= 7 && currentHour <= 15;
+    let IsVaildDay = currentDay >= 0 && currentDay <= 4;
+
+    if(IsVaildTime && IsVaildDay){
         Values.forEach((Hiding) => document.getElementById(Hiding).style.display = "block");
         document.getElementById("98315").style.display = "none"; //ليبل التنبيه
     }else{
